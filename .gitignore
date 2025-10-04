@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+env/
+venv/
+*.egg-info/
+
+# Data & outputs
+data/
+models/
+embeddings/
+llm/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
